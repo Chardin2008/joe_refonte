@@ -1,0 +1,105 @@
+.joe-editor-section-card {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 8px 14px;
+  width: min(100%, 940px);
+  padding: 24px 28px;
+  border: 1px solid rgba(21, 26, 30, 0.12);
+  border-left: 5px solid #1E6B8C;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 14px 36px rgba(21, 26, 30, 0.06);
+}
+
+.joe-editor-section-kicker {
+  grid-column: 2;
+  width: fit-content;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #1F252B;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.joe-editor-section-card strong {
+  grid-column: 2;
+  color: #151A1E;
+  font-size: 26px;
+  line-height: 1.15;
+}
+
+.joe-editor-section-card p {
+  grid-column: 2;
+  margin: 0;
+  padding: 13px 0 13px 18px;
+  border-left: 5px solid #1E6B8C;
+  color: #1F252B;
+  font-size: 15px;
+}
+
+.joe-editor-section-card small {
+  grid-column: 2;
+  color: #69747D;
+  font-size: 12px;
+}
+
+.joe-editor-section-icon {
+  grid-row: 1 / span 4;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: rgba(30, 107, 140, 0.12);
+  color: #1E6B8C;
+  font-size: 24px;
+}
+
+.joe-editor-section-note {
+  padding: 10px 12px;
+  border: 1px solid rgba(57, 169, 107, 0.22);
+  border-radius: 12px;
+  background: rgba(57, 169, 107, 0.08);
+  color: #1F252B;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.joe-editor-fields-panel {
+  margin-top: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.joe-editor-field-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding-top: 12px;
+}
+
+.joe-editor-field-grid .components-base-control {
+  margin-bottom: 0;
+}
+
+.joe-editor-field-grid .components-base-control__label {
+  color: #151A1E;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.joe-editor-field-grid textarea.components-textarea-control__input {
+  min-height: 96px;
+}
+
+@media (max-width: 782px) {
+  .joe-editor-field-grid {
+    grid-template-columns: 1fr;
+  }
+}

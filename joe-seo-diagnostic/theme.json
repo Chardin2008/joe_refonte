@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "780px",
+      "wideSize": "1160px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "paper", "name": "Paper", "color": "#F7F4EE" },
+        { "slug": "white", "name": "White", "color": "#FFFFFF" },
+        { "slug": "graphite", "name": "Graphite", "color": "#151A1E" },
+        { "slug": "ink", "name": "Ink", "color": "#1F252B" },
+        { "slug": "steel", "name": "Steel", "color": "#69747D" },
+        { "slug": "pipe-blue", "name": "Pipe Blue", "color": "#1E6B8C" },
+        { "slug": "map-blue", "name": "Map Blue", "color": "#D9ECF2" },
+        { "slug": "growth-green", "name": "Growth Green", "color": "#39A96B" },
+        { "slug": "rank-gold", "name": "Rank Gold", "color": "#E3B341" },
+        { "slug": "alert-coral", "name": "Alert Coral", "color": "#E76F51" }
+      ]
+    },
+    "typography": {
+      "fluid": false,
+      "fontFamilies": [
+        {
+          "fontFamily": "Inter, Manrope, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+          "slug": "interface",
+          "name": "Interface"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Small", "size": "0.875rem" },
+        { "slug": "base", "name": "Base", "size": "1rem" },
+        { "slug": "large", "name": "Large", "size": "1.125rem" },
+        { "slug": "heading", "name": "Heading", "size": "2.25rem" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#F7F4EE",
+      "text": "#1F252B"
+    },
+    "typography": {
+      "fontFamily": "Inter, Manrope, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "lineHeight": "1.55"
+    }
+  }
+}

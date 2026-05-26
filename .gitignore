@@ -1,0 +1,29 @@
+.env
+.plugin-downloads/
+
+# Local backup / previous themes, intentionally not published
+joe-le-plombier/
+joe-le-plombier-refonte-theme/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependency and build folders if added later
+node_modules/
+vendor/
+
+# Local exports and backups
+*.wpress
+*.sql
+*.tar
+*.tar.gz
+*.zip
+
+# WordPress runtime folders if ever copied locally
+wp-content/upgrade/
+wp-content/uploads/
+wp-content/ai1wm-backups/
+wp-content/updraft/

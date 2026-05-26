@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" role="img" aria-labelledby="title desc">
+  <title id="title">Top-One-Position</title>
+  <desc id="desc">Logo Top-One-Position avec marque circulaire et flèche ascendante.</desc>
+  <rect width="620" height="210" fill="none"/>
+  <g fill="none" stroke="#2f8787" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="105" cy="105" r="78" stroke-width="18"/>
+    <circle cx="105" cy="105" r="52" stroke-width="8" opacity=".95"/>
+    <path d="M66 129 105 72l39 57" stroke="#ffffff" stroke-width="12"/>
+  </g>
+  <g fill="#2f8787" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="17">
+    <text x="230" y="82" font-size="44">TOP-ONE</text>
+    <text x="230" y="143" font-size="44">POSITION</text>
+  </g>
+</svg>
